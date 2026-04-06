@@ -1,4 +1,4 @@
-resource_group_name              = "TaskBoardRG"
+azurerm_resource_group_name      = "TaskBoardRG"
 resource_group_location          = "France Central"
 app_service_plan_name            = "task-board-app-service-plan"
 app_service_name                 = "task-board-app-service"
